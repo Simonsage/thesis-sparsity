@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+venv/
+*.log
+*.ckpt
+*.bin
+*.pt
+*.pth
+*.log
+*.pt
+*.pth
+*.log
+__pycache__/
+*.pyc
+.DS_Store
